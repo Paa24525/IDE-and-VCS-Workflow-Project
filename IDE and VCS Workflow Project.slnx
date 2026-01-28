@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="IDE and VCS Workflow Project/IDE and VCS Workflow Project.vcxproj" Id="e552b8d0-efb2-4405-a084-ff451dbf6301" />
+</Solution>
